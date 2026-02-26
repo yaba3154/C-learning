@@ -6,6 +6,8 @@ int main(){
     printf("年龄:%d\n",age);//int对应的占位符
     printf("等级:%c\n",grade);//char对应的占位符 %c
     //
-    printf("内存物理地址");
-    printf("");
+    printf("内存物理地址: ");
+    printf("age的地址:%p\n",&age);
+    printf("grade的地址:%p\n",&grade); //%P是存放十六位进制数地址的占位符
+    return 0;
 }
